@@ -3,10 +3,10 @@ Welcome to the apelete wiki!
 
 Group JIMS
 ----------
-Joseph AYOUB
-Mohammed Ibaad SHAMS
-Mahmoud NASSER
-Sultan AMIOUR
+- Joseph AYOUB
+- Mohammed Ibaad SHAMS
+- Mahmoud NASSER
+- Sultan AMIOUR
 
 Topic: Administrative and Integration Roadmap for EPITA International
        students
@@ -18,10 +18,10 @@ https://github.com/s-amiour/epiform
 
 Group 2
 -------
-Irina Kiseleva
-Tatchi Willy Junior
-Aleksandra Temereva
-Kelyan Ihinack
+- Irina Kiseleva
+- Tatchi Willy Junior
+- Aleksandra Temereva
+- Kelyan Ihinack
 
 Topic: Spotify-like Playlist Visualizer (R3F for front end, API,
        Python for back, database)
