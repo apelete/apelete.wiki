@@ -3,10 +3,10 @@ Welcome to the apelete wiki!
 
 Group JIMS
 ----------
-- Joseph AYOUB
-- Mohammed Ibaad SHAMS
-- Mahmoud NASSER
-- Sultan AMIOUR
+# Joseph AYOUB
+# Mohammed Ibaad SHAMS
+# Mahmoud NASSER
+# Sultan AMIOUR
 
 Topic: Administrative and Integration Roadmap for EPITA International
        students
