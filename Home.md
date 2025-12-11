@@ -2,7 +2,7 @@ Welcome to the apelete wiki!
 ============================
 
 Group JIMS
-==========
+----------
 Joseph AYOUB
 Mohammed Ibaad SHAMS
 Mahmoud NASSER
@@ -17,7 +17,7 @@ Short description: This project offers a guide that details the French
 https://github.com/s-amiour/epiform
 
 Group 2
-=======
+-------
 Irina Kiseleva
 Tatchi Willy Junior
 Aleksandra Temereva
